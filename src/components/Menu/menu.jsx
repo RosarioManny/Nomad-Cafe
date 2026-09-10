@@ -60,7 +60,7 @@ const Menu = () => {
                     whitespace-nowrap
                     ${theme.color.text.default} 
                     ${category === menuCat.id 
-                      ?  `${theme.color.background.accent} ${theme.color.text.light} `
+                      ?  `${theme.color.background.accent} ${theme.color.text.light}`
                       :  ` hover:bg-gamboge/20 hover:shadow-sm`
                     }
                   `}
