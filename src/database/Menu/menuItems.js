@@ -13,7 +13,7 @@ const menuItems = [
   },
   {
     category: "The Traveler Sandwich",
-    description: "Two eggs and your choice of cheese (sub eggs for avocado +$1)",
+    description: "Two eggs and your choice of cheese (Sub eggs for avocado +$1)",
     price: 6,
     options:[ 
       {
@@ -64,9 +64,9 @@ const menuItems = [
         price: 8,
         description: "Two tortillas, eggs, pico de gallo, avocado, cheddar",
         modifiers: [
-          { name: "Add Bacon", price: 3 },
-          { name: "Add Ham", price: 3 },
-          { name: "Add Turkey", price: 3 }
+          { name: "Bacon", price: 3 },
+          { name: "Ham", price: 3 },
+          { name: "Turkey", price: 3 }
         ]
       },
       {
@@ -74,8 +74,8 @@ const menuItems = [
         price: 11,
         description: "Smashed avocado on thick cut multigrain toast topped with pico de gallo and sprouts ",
         modifiers: [
-          { name: "Add egg", price: 3 },
-          { name: "Sub Gluten Free bread", price: 3 }
+          { name: "Egg", price: 3 },
+          { name: "Sub gluten-free bread", price: 3 }
         ]
       },
       {
@@ -138,6 +138,10 @@ const menuItems = [
       },
       { name: "Two Eggs", 
         price: 3
+      },
+      {
+        name: "Two slices of toast",
+        price: 2,
       }
     ]
   }

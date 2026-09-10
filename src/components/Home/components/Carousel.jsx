@@ -32,8 +32,8 @@ const Carousol = () => {
   
         onClick={handlePrevious}
         className={`
-          ${theme.color.background.accent} ${theme.text.body}
-          absolute left-0 z-10 hover:bg-firebrick hover:text-oatmilk transition-color duration-300 p-2 ml-6 rounded shadow-md`}
+          ${theme.color.background.primary} ${theme.color.text.light}
+          absolute left-0 z-10 hover:scale-110 transition-all duration-300 p-2 ml-6 rounded shadow-md`}
       >
         &lt;
       </button>
@@ -58,7 +58,9 @@ const Carousol = () => {
       </div>
       <button 
         onClick={handleNext}
-        className="absolute right-0 z-10 bg-gamboge text-espresso hover:bg-firebrick hover:text-oatmilk transition-color duration-300 p-2 mr-4 rounded shadow-md"
+        className={`
+          ${theme.color.background.primary} ${theme.color.text.light}
+          absolute right-0 z-10 hover:scale-110 transition-all duration-300 p-2 mr-4 rounded shadow-md`}
         >
         &gt;
       </button>

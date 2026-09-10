@@ -13,7 +13,7 @@ export const theme  = {
     firstLetter: "text-2xl md:text-4xl",
     subheading: "text-2xl md:text-3xl",
     menuHeading: "text-xl md:text-2xl",
-    body: "text-base sm:text-lg tracking-[.01rem]",
+    body: "text-base sm:text-lg tracking-[0.015rem]",
     advisoryText: "text-sm italic md:text-md",
     underline: "underline underline-offset-4",
     footer: "text-sm md:text-base",
@@ -21,9 +21,9 @@ export const theme  = {
   layout: {
     default: "flex justify-center m-4 place-items-center",
     text: "text-center",
-    hr: "w-2/3 h-[5px] my-4 rounded",
+    hr: "w-full h-[5px] my-4 rounded",
     para_spacing: "mb-10",
-    column: "flex flex-col align-center items-center",
+    column: "flex flex-col align-center justify-center",
     row: "flex justify-center",
     footer: {
       section: "text-center my-4",
@@ -34,13 +34,14 @@ export const theme  = {
       default: "text-espresso",
       primary: "text-firebrick",
       secondary: "text-gamboge",
-      nav: "text-oatmilk"
+      light: "text-oatmilk"
     },
     background: {
       default: "bg-espresso",
       primary: "bg-firebrick",
       secondary: "bg-oatmilk",
-      accent: "bg-gamboge"
+      accent: "bg-gamboge",
+      accentMuted: "bg-gamboge/70"   // new, full literal class
     }
   },
   animation: {

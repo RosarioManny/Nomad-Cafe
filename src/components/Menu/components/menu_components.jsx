@@ -9,7 +9,7 @@ export const Pill = ({ className, children }) => (
 
 // PricePill — for standalone prices
 export const PricePill = ({ price }) => (
-  <span className={`px-3 py-1 rounded text- font-semibold whitespace-nowrap`}>
+  <span className={`px-3 py-1 rounded bg-oatmilk font-semibold whitespace-nowrap`}>
     {price}
   </span>
 )
@@ -23,7 +23,7 @@ export const SizePills = ({ sizes, ariaLabel }) => (
     {Object.entries(sizes).map(([size, price]) => (
       <li
         key={size}
-        className="border border-gamboge bg-oatmilk px-3 py-1 rounded text-sm"
+        className="border border-gamboge bg-oatmilk px-2 py-1 rounded text-sm"
       >
         <span className="font-semibold">{size}</span> — {typeof price === 'number' ? `$${price}` : price}
       </li>
@@ -63,16 +63,19 @@ export const AdvisoryNote = ({ children, ariaLabel }) => (
 )
 
 // ItemRow — name + price pill in a justified row, for menu items with descriptions
-export const ItemRow = ({ id, name, price }) => (
+export const ItemRow = ({ underline=true, id, name, price }) => (
   <div className="flex items-center justify-between gap-4 mb-1">
     <h2
       id={id}
-      className={`${theme.color.text.primary} ${theme.text.underline} ${theme.text.menuHeading}`}
+      className={`
+        ${theme.color.text.primary} 
+        ${underline ? theme.text.underline : ''} 
+        ${theme.text.menuHeading}`}
     >
       {name}
     </h2>
-    <p className={`${theme.color.text.primary} font-black`}>
-      ${price}
+    <p className={` bg-oatmilk px-3 py-1 rounded whitespace-nowrap`}>
+      ${price} 
     </p>
   </div>
 )

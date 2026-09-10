@@ -6,8 +6,7 @@ import InfiniteGallery from './components/InfiniteCarousel'
 import Carousol from './components/Carousel'
 import ScrollToAnchor from '../../utils/scrollToAnchor'
 import sweetsItems from '../../database/Menu/sweetsItems'
-import { hoursOfOperation } from '../../database/Home/hoursOfOperation'
-
+import { HorizontalRule } from '../Components/HorizontalRule'
 
 const Home = () => {
   const [yearsInBusiness, setYearsInBusiness] = useState(0)
@@ -15,22 +14,27 @@ const Home = () => {
   const currentYear = new Date().getFullYear()
 
   function gelatoSelection() {
-    const selectedGelato = gelatos.slice(2, 6);
-  return (
-      <ul className={`
-        md:text-lg
-        flex justify-center items-center
-        divide-x-2 divide-gamboge 
-        text-espresso text-sm`}>
-        {selectedGelato.map((flavor, i ) => (
-          <li 
-          className='px-2 items-center flex justify-center text-center'
-          key={i}> {flavor}</li>
-          ))
-        }
+    const selectedGelato = gelatos.slice(0, 4);
+
+    return (
+      <ul className='grid grid-cols-2 md:grid-cols-4 gap-2'>
+        {selectedGelato.map((flavor, i) => (
+          <li
+            key={i}
+            className={`
+              ${theme.color.text.default}
+              ${theme.text.advisoryText}
+              bg-oatmilk rounded px-3 py-2
+              flex items-center justify-center text-center
+              shadow-sm
+              `}
+          >
+            {flavor}
+          </li>
+        ))}
       </ul>
-  )
-}
+    );
+  }
   // Automatically update years in business
   useEffect(() => {
     const yearOfOpen = 2018
@@ -56,11 +60,74 @@ const Home = () => {
         img_mobile={"/gallery/Inside_gelato.webp"}
         img_alt='Barista preparing espresso at Nomad Cafe'
         togglePan={true}
+        menu={true}
       />
       
       {/* Main content section with ID for skip navigation */}
       <section id="main-content">
         {/* Intro Section */}
+          <InfiniteGallery 
+            images={imageGallery}
+            aria-label="Gallery of Nomad Cafe images"
+          /> 
+
+        {/* <HorizontalRule /> */}
+        
+        {/* Incoming NEW Section - Gelato  */}
+        <section className={`
+          relative overflow-hidden rounded-lg shadow-md 
+          mx-2 sm:mx-auto my-8 aspect-[3/4] md:aspect-[4/3] max-w-md md:max-w-2xl
+          `}>
+            
+  <img
+    className='absolute inset-0 w-full h-full object-cover'
+    src="products/Nomad_Choc_Matcha_Gelato.png"
+    alt="Customer holding two scoop Matcha Coconut & Chocolate Hazelnut gelato"
+  />
+
+  {/* Bottom gradient — only covers lower portion, not full image */}
+  <div
+    className='absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-espresso via-espresso/30 to-espresso/0'
+    aria-hidden="true"
+  />
+
+  {/* Title, description, and button as a flex row */}
+  <div className={`
+    absolute top-4 left-4 right-4 z-10
+    flex items-start justify-between gap-3
+    ${theme.color.text.light}
+    drop-shadow-md
+    `}>
+    <div>
+      <h2 className={`${theme.text.subheading} ${theme.text.underline}`}>
+        In-housemade  Gelatos
+      </h2>
+      <p className={`${theme.text.body} mt-1 text-sm`}>
+        Rotating original flavors.
+      </p>
+    </div>
+
+    <a
+      href='/menu/#gelato'
+      className={`
+        shrink-0
+        ${theme.color.background.primary} 
+        ${theme.color.text.light}
+        hover:bg-gamboge cursor-pointer transition-colors duration-300 px-3 py-2 rounded shadow-md text-sm
+        `}>
+      Prices & Flavors
+    </a>
+  </div>
+
+  {/* flavor grid pinned to bottom, sitting on the gradient */}
+  <div className='absolute bottom-4 inset-x-0 z-10 flex justify-center px-4'>
+    <div className='w-full max-w-xs md:max-w-xl'>
+      {gelatoSelection()}
+    </div>
+  </div>
+</section>
+        {/* <HorizontalRule /> */}
+      {/* Intro Section */}
         <section aria-labelledby="intro-heading">
           <h1 
             id="intro-heading"
@@ -81,94 +148,8 @@ const Home = () => {
               We strive to provide the best atmosphere with a warm staff, lovely coffee, great food and more!
             </p>
           </div>
-        </section>
-          
-          <InfiniteGallery 
-            images={imageGallery}
-            aria-label="Gallery of Nomad Cafe images"
-          /> 
+        </section> 
 
-        <div className='flex justify-center m-4 md:m-6'>
-          <hr 
-            className={`${theme.layout.default} ${theme.layout.hr} ${theme.color.background.accent} w-3/4`}
-            aria-hidden="true"
-          />
-        </div>
-        <section className='relative flex flex-col sm:flex-row items-center justify-center'>
-          <img
-            className="absolute inset-auto  size-72 object-contain z-0 opacity-30"
-            src="/icons-logos/Nomad-Logo-Simple-Transparent-White.webp"
-            alt=""
-            aria-hidden="true"
-          />
-          <h1 className={`${theme.text.heading} ${theme.color.text.primary} relative z-10 items-center mx-10`}> Hours :</h1>
-          <div 
-            className={`${theme.text.body} relative z-10  grid grid-cols-1 gap-4 mb-8`}
-            role="table"
-            aria-label="Business hours"
-            >
-            {hoursOfOperation.map((time, index) => (
-              <div 
-              key={index}
-              className="relative z-10 flex justify-between items-center p-2 bg-oatmilk rounded-lg"
-              role="row"
-              >
-                <span 
-                  className="font-semibold pr-6 "
-                  role="cell"
-                  >
-                  {time.days} 
-                </span>
-                <span 
-                  className={`${theme.color.text.primary} font-bold`}
-                  role="cell"
-                  >
-                  {time.hours}
-                </span>
-              </div>
-            ))}
-          </div>
-        </section>
-        <hr 
-          className={`${theme.layout.default} ${theme.layout.hr} ${theme.color.background.accent} mx-auto my-10 w-3/4`}
-          aria-hidden="true"
-        />
-        {/* Incoming NEW Section - Gelato  */}
-        <section className={`
-        my-4 flex flex-col items-center
-        ${theme.color.text.default} 
-        `}>
-        <h1 className={`
-          ${theme.color.text.primary} 
-          ${theme.text.heading}
-          `}>
-            What's New?
-        </h1>
-        <div className='w-3/4 gap-4 my-4 flex flex-col md:justify-evenly md:flex-row md:justify-center items-center'>
-          <img 
-            className='w-[60%] sm:w-[40%]  rounded object-cover  shadow-md shadow-black my-4'
-            src="products/Nomad_Choc_Matcha_Gelato.png" 
-            alt="Customer holding two scoop Matcha Coconut & Chocolate Hazelnut gelato"
-          />
-          <div className='mx-4 flex flex-col items-center'>
-            <div className={`text-center`}>
-              <p className={`${theme.text.firstLetter} ${theme.text.underline}`}>Homemade Gelatos</p>
-              <p className='md:text-md'>Featuring a rotating selection of handcrafted flavors. <br/>Current offerings may include...</p>
-            </div>
-            <hr className={`${theme.color.background.accent} ${theme.layout.hr}`}/>
-            {gelatoSelection()}
-            <a 
-            href='/menu/#gelato'
-            className={`
-              ${theme.color.background.accent} 
-              hover:bg-firebrick hover:text-oatmilk cursor-pointer transition-color duration-300 p-2 my-6 rounded shadow-md
-              `}>
-                View Price & Past Flavors
-            </a>
-          </div>
-        </div>
-        
-      </section>
         {/* Customer Reviews */}
         <section aria-labelledby="reviews-heading">
           <h2 

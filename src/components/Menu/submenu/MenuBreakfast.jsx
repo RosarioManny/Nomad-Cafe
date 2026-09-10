@@ -132,7 +132,7 @@ export const MenuBreakfast = () => {
             {signatureDishes.category}
           </h2>
 
-          <div className="space-y-6">
+          <div className=" grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
             {signatureDishes.items.map((dish, i) => (
               <div
                 key={i}
@@ -237,7 +237,7 @@ export const MenuBreakfast = () => {
                 role="listitem"
               >
                 <h3 className={`${theme.color.text.primary} ${theme.text.body}`}>
-                  {dish.name}
+                  {dish.name} 
                 </h3>
                 <PricePill price={`$${dish.price}`}/>
               </div>

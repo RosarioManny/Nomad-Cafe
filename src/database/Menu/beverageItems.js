@@ -235,10 +235,10 @@ const beverageItems = [
         "name": "Martinelli's Apple Juice",
         "price": 5.5
       },
-      {
-        "name": "Guayaki Yerba Mate",
-        "price": 3.75
-      },
+      // {
+      //   "name": "Guayaki Yerba Mate",
+      //   "price": 3.75
+      // },
       {
         "name": "Perrier",
         "price": 2,
@@ -248,11 +248,11 @@ const beverageItems = [
         "price": 5,
         "varieties": ["Orange Juice", "Orange & Beet", "Carrot, Ginger, Tumeric & Apple", "Lemonade", "Strawberry Lemonade"] 
       },
-      {
-        "name": "BKE Kombucha",
-        "price": 6,
-        "varieties": ["Yerba Mate & Lemon", "Pear & Chrysanthemum"] 
-      },
+      // {
+      //   "name": "BKE Kombucha",
+      //   "price": 6,
+      //   "varieties": ["Yerba Mate & Lemon", "Pear & Chrysanthemum"] 
+      // },
       {
         "name": "San Pellegrino", 
         "price": 2.25,

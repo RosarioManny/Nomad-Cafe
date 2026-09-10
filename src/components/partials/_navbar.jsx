@@ -60,38 +60,39 @@ const Navbar = () => {
         Skip to main content
       </a>
       <nav 
-        className="bg-obscuro/50 
-        z-20 max-h-[15vh] absolute w-screen p-2 shadow-sm
+        className="bg-gradient-to-b from-espresso via-espresso/60 to-espresso/0 
+        z-20 max-h-[12vh] absolute w-screen p-2 shadow-sm
         justify-between items-center flex
         top-0 right-0 left-0 
         transition-all duration-500"
         aria-label="Main navigation"
       >
         <Link 
-          className="w-24 focus:outline-1 rounded" 
+          className="w-20 flex m-2 focus:outline-1 rounded" 
           to="/"
           aria-label="Nomad Cafe homepage"
         >
           <img 
-            className="m-2 hover:animate-pulse cursor-pointer" 
+            className="hover:animate-pulse cursor-pointer" 
             src="/icons-logos/Nomad-Logo-Simple-Transparent-White.webp" 
             alt="Nomad Cafe Logo" 
             width={150}
             height={100}
             loading="lazy"
           />
+        
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex gap-8">
+        <div className="hidden md:flex gap-4 mr-4">
           {navLinks.map((link) => (
             <Link 
               key={link} 
               to={`/${link}`} 
-              className={`${theme.color.text.nav} relative group text-2xl mx-4 hover:animate-pulse p-2 focus:outline-1 rounded transition-all duration-200`}
+              className={`${theme.color.text.light} relative group text-2xl  hover:animate-pulse p-2 focus:outline-1 rounded transition-all duration-200`}
               aria-current={location.pathname === `/${link}` ? 'page' : undefined}
             >
-              {link.charAt(0).toUpperCase() + link.slice(1)}
+              {link.charAt(0).toUpperCase() + link.slice(1)} 
               <span 
                 className={`${theme.animation.hover.underline}`}
                 aria-hidden="true"
@@ -134,7 +135,11 @@ const Navbar = () => {
                 key={link} 
                 to={`/${link}`} 
                 onClick={handleClick}
-                className="hover:animate-pulse p-4 relative group focus:outline-1 focus:ring-offset-2 focus:ring-offset-firebrick rounded transition-all duration-200"
+                className="
+                p-2 relative group 
+                focus:animate-pulse 
+                focus:outline-1 focus:ring-offset-2 focus:ring-offset-firebrick 
+                transition-all duration-200"
                 tabIndex={isToggled ? 0 : -1}
                 aria-current={location.pathname === `/${link}` ? 'page' : undefined}
               >

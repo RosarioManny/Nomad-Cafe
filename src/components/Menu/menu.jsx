@@ -56,12 +56,12 @@ const Menu = () => {
                   onKeyDown={(e) => handleKeyDown(e, menuCat.id)}
                   className={`
                     md:px-4 p-2 rounded-lg transition-all duration-300 ease-in-out 
-                    focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2
+                    focus:outline-none focus:ring-2 focus:ring-gamboge/50 focus:ring-offset-2
                     whitespace-nowrap
-                    ${theme.color.text.default}
+                    ${theme.color.text.default} 
                     ${category === menuCat.id 
-                      ?  `${theme.color.background.accent}  shadow-md`
-                      :  ` hover:bg-amber-200 hover:shadow-sm`
+                      ?  `${theme.color.background.accent} ${theme.color.text.light} `
+                      :  ` hover:bg-gamboge/20 hover:shadow-sm`
                     }
                   `}
                   role="tab"

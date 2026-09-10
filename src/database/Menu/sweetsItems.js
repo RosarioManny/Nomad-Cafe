@@ -20,6 +20,10 @@ const sweetsItems = [
       "price": 4.25
       },
       {
+      "name": "Rosemary Goat Cheese Torsade",
+      "price": 4.25
+      },
+      {
       "name": "Muffins",
       "price": 3,
       "varieties": [
@@ -36,6 +40,10 @@ const sweetsItems = [
           "Chocolate Chip", 
           "Oatmeal Raisin",
         ]
+      },
+      {
+        "name": "Vegan Tahini Chocolate Chip Cookie",
+        "price": 5
       },
       {
       "name": "Gluten-Free Strawberry Financier",
@@ -70,6 +78,9 @@ const sweetsItems = [
     [
       "*Chocolate Hazelnut",
       "*Vanilla Miso",
+      "Romeu E Julieta (Guava & Cheese)",
+      "Coffee Creme Brulee ",
+      "Figero",
       "Cold Brew",
       "Creme Brulee",
       "Strawberry",
@@ -81,11 +92,14 @@ const sweetsItems = [
       "Cold Brew Rose Chai",
       "Mint Stracciatella",
       "Almond Taragon",
-
+      "Salted Honey & Orange Blossom",
+      
       "Vegan Matcha Coconut (v)",
+      "Plum Sorbet (v)",
       "Passion Fruit Sorbet (v)",
       "Lemon Sorbet (v)",
-      "Blueberry Ginger Sorbet (v)"
+      "Blueberry Ginger Sorbet (v)",
+      "Watermelon Hibiscus (v)",
     ], 
     "items": [
       {

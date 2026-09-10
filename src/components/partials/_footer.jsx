@@ -2,13 +2,15 @@ import { Link } from "react-router-dom"
 import { theme } from "../../styles/themes"
 import { socialMedias } from "../../database/Home/socialMedias"
 import ScrollToAnchor from "../../utils/scrollToAnchor"
+import { hoursOfOperation } from "../../database/Home/hoursOfOperation"
+import { HoursComponent } from "../Components/Hourscomponent"
 
 const Footer = () => {
 
 
   return (
     <footer
-      className="mt-10 bottom-0 w-screen text-white"
+      className="mt-10 z-90 bottom-0 w-screen text-white"
       role="contentinfo"
       aria-label="Site footer"
     >
@@ -27,10 +29,11 @@ const Footer = () => {
           >
             <h2
               id="footer-about-heading"
-              className={`${theme.text.subheading} ${theme.text.underline} mb-3`}
+              className={`${theme.text.subheading} ${theme.text.underline} text-center mb-3`}
             >
               About Nomad Cafe
             </h2>
+            <HoursComponent background={false} lightMode={true} />
             <p className={`${theme.text.footer} mb-4`}>
               Your neighborhood restaurant in Ridgewood, New York serving delicious handmade food,
               from our customizable Traveler sandwich to our popular Cheddar Smashbrowns.
