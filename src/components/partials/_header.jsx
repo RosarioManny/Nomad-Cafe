@@ -18,7 +18,7 @@ const Header = ({ tag, img, menu=false, img_alt = "Header image", tag_alt = "Nom
     return () => clearTimeout(timer); 
   }, [img])
   return ( 
-    <header id="Header" className="h-[60vh]  min-h-[400px] relative mb-8 border-solid border-firebrick border-b-4">     
+    <header id="Header" className="h-[60vh]  min-h-[400px] relative mb-8 border-solid border-obscuro border-b-4">     
       <div className="relative h-full overflow-hidden">
         {/* Hero Image */}
         <img 
@@ -71,13 +71,13 @@ const Header = ({ tag, img, menu=false, img_alt = "Header image", tag_alt = "Nom
               bg-white
               ${theme.color.text.default} 
               ${theme.text.menuHeading}
+              ${theme.design.black_border}
               max-w-[25%] w-full font-black
-              border-solid border-black border-l-8 border-b-8 border-r-2 border-t-2
               flex justify-center items-center text-center
               py-2
               hover:bg-gamboge hover:-translate-y-1 hover:translate-x-1
               cursor-pointer 
-              transition-color duration-300  shadow-md
+              transition-color duration-300 
               `}>
               Menu
             </a>

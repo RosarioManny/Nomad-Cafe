@@ -12,9 +12,10 @@ const ReviewCard = ({name, review, rating, path, key, source}) => {
     <li key={key} 
     className={` 
       ${theme.color.background.secondary }
+      ${theme.design.thin_gamboge_border}
       w-[250px] mr-[24px] flex flex-col justify-between 
       list-none shadow-lg shadown-black border-gamboge border-2 border-solid min-h-[280px] p-3 
-      rounded-lg bg-opacity-80`}>
+      bg-opacity-80`}>
       <div>
         <p className={`${theme.color.text.default}`}>{name}</p>
         <p className='flex justify-end'>

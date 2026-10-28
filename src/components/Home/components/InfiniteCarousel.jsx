@@ -1,5 +1,6 @@
 import { motion, useAnimation } from 'framer-motion';
 import { useEffect } from 'react';
+import { theme } from '../../../styles/themes'
 
 const InfiniteGallery = ({ images }) => {
   const controls = useAnimation();
@@ -29,23 +30,23 @@ const InfiniteGallery = ({ images }) => {
   }, [images.length, controls]);
 
   return (
-    <div className={`overflow-hidden `}>
+    <div className={`overflow-hidden border border-obscuro border-y-[4px] `}>
       <motion.ul 
-        className="flex w-screen gap-4 h-1/4 h-80" // Using flex instead of your layout class
+        className="flex w-screen h-1/3 " // Using flex instead of your layout class
         animate={controls}
-        style={{ width: 'max-content' }} // Allows horizontal expansion
+        // style={{ width: 'max-content' }} // Allows horizontal expansion
       >
         {duplicatedImages.map((image, i) => (
           <motion.li 
             key={`${image.path}-${i}`}
-            className="flex-shrink-0 flex items-center"
+            className=" flex-shrink-0 flex items-center"
             
           >
             {image.path ? (
               <img 
                 src={image.path} 
                 alt={image.alt_text || "Nomad Cafe Product"}
-                className='rounded object-fill min-w-[250px] w-[250px] h-[300px] shadow-md shadow-black'
+                className={`object-fill min-w-[250px] w-[250px] h-[300px] `}
                 loading={i > 3 ? 'lazy' : 'eager'}
                 width={250}
                 height={300}

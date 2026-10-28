@@ -8,7 +8,7 @@ const Navbar = () => {
 
    // Close mobile menu when route changes
   useEffect(() => {
-    setIsToggled(true)
+    setIsToggled(false)
   }, [location])
 
   // Handle escape key and scroll locking
@@ -38,6 +38,7 @@ const Navbar = () => {
 
   const handleClick = () => {
     setIsToggled(!isToggled)
+    console.log(isToggled ? "Menu closed" : "Menu opened")
   }
 
 
@@ -165,7 +166,7 @@ const Navbar = () => {
 }
 
 const BurgerLine = ({ isToggled, index }) => {
-  const lineClass = `bg-oatmilk border border-black border-l-4 border-b-4 p-[2px] block h-full w-12 transition-transform duration-300 ease-in-out`;
+  const lineClass = `bg-oatmilk border border-black border-2 p-[2px] block h-full w-12 transition-transform duration-300 ease-in-out`;
   const transforms = [
     isToggled ? "rotate-45 translate-y-2 " : "",
     isToggled ? "opacity-0" : "opacity-100",

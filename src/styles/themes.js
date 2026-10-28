@@ -18,6 +18,16 @@ export const theme  = {
     underline: "underline underline-offset-4",
     footer: "text-sm md:text-base",
   },
+  design: {
+    black_border: "border-solid border-black border-l-8 border-b-8 border-r-2 border-t-2",
+    red_border: "border-solid border-firebrick border-l-8 border-b-8 border-r-2 border-t-2",
+    brown_border: "border-solid border-espresso border-l-8 border-b-8 border-r-2 border-t-2",
+    gamboge_border: "border-solid border-gamboge border-l-8 border-b-8 border-r-2 border-t-2",
+    thin_black_border: "border-solid border-black border-l-4 border-b-4 border-r-2 border-t-2",
+    thin_red_border: "border-solid border-firebrick border-l-4 border-b-4 border-r-2 border-t-2",
+    thin_brown_border: "border-solid border-espresso border-l-4 border-b-4 border-r-2 border-t-2",
+    thin_gamboge_border: "border-solid border-gamboge border-l-4 border-b-4 border-r-2 border-t-2",
+  },
   layout: {
     default: "flex justify-center m-4 place-items-center",
     text: "text-center",
@@ -31,7 +41,7 @@ export const theme  = {
     },
   color: {
     text: {
-      default: "text-espresso",
+      default: "text-obscuro",
       primary: "text-firebrick",
       secondary: "text-gamboge",
       light: "text-oatmilk"

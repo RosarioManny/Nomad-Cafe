@@ -24,7 +24,8 @@ const Home = () => {
             className={`
               ${theme.color.text.default}
               ${theme.text.advisoryText}
-              bg-oatmilk rounded px-3 py-2
+              border border-obscuro 
+              bg-oatmilk px-2 py-1
               flex items-center justify-center text-center
               shadow-sm
               `}
@@ -73,59 +74,62 @@ const Home = () => {
 
         {/* <HorizontalRule /> */}
         
-        {/* Incoming NEW Section - Gelato  */}
-        <section className={`
-          relative overflow-hidden rounded-lg shadow-md 
-          mx-2 sm:mx-auto my-8 aspect-[3/4] md:aspect-[4/3] max-w-md md:max-w-2xl
-          `}>
-            
-  <img
-    className='absolute inset-0 w-full h-full object-cover'
-    src="products/Nomad_Choc_Matcha_Gelato.png"
-    alt="Customer holding two scoop Matcha Coconut & Chocolate Hazelnut gelato"
-  />
-
-  {/* Bottom gradient — only covers lower portion, not full image */}
-  <div
-    className='absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-espresso via-espresso/30 to-espresso/0'
-    aria-hidden="true"
-  />
-
-  {/* Title, description, and button as a flex row */}
-  <div className={`
-    absolute top-4 left-4 right-4 z-10
-    flex items-start justify-between gap-3
-    ${theme.color.text.light}
-    drop-shadow-md
+  {/* Incoming NEW Section - Gelato  */}
+  <section className={`
+    relative overflow-hidden
+    ${theme.design.black_border}
+    mx-2 sm:mx-auto my-8 aspect-[3/4] md:aspect-[4/3] max-w-md md:max-w-2xl
     `}>
-    <div>
-      <h2 className={`${theme.text.subheading} ${theme.text.underline}`}>
-        In-housemade  Gelatos
-      </h2>
-      <p className={`${theme.text.body} mt-1 text-sm`}>
-        Rotating original flavors.
-      </p>
+            
+    <img
+      className='absolute inset-0 w-full h-full object-cover'
+      src="products/Nomad_Choc_Matcha_Gelato.png"
+      alt="Customer holding two scoop Matcha Coconut & Chocolate Hazelnut gelato"
+    />
+
+    {/* Bottom gradient — only covers lower portion, not full image */}
+    <div
+      className='absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-espresso via-espresso/30 to-espresso/0'
+      aria-hidden="true"
+    />
+
+    {/* Title, description, and button as a flex row */}
+    <div className={`
+      absolute top-4 left-4 right-4 z-10
+      flex items-start justify-between gap-3
+      ${theme.color.text.light}
+      drop-shadow-md 
+      `}>
+      <div>
+        <h2 className={`${theme.text.subheading} ${theme.text.underline}`}>
+          In-housemade  Gelatos
+        </h2>
+        <p className={`${theme.text.body} mt-1 text-sm`}>
+          Rotating original flavors.
+        </p>
+      </div>
+
+      <a
+        href='/menu/#gelato'
+        className={`
+          shrink-0
+          ${theme.color.background.primary} 
+          ${theme.color.text.light}
+          ${theme.design.thin_black_border}
+          hover:bg-gamboge hover:bg-gamboge hover:-translate-y-1 hover:translate-x-1
+          cursor-pointer transition-all duration-300 px-3 py-2  text-sm
+          `}>
+        Prices & Flavors
+      </a>
     </div>
 
-    <a
-      href='/menu/#gelato'
-      className={`
-        shrink-0
-        ${theme.color.background.primary} 
-        ${theme.color.text.light}
-        hover:bg-gamboge cursor-pointer transition-colors duration-300 px-3 py-2 rounded shadow-md text-sm
-        `}>
-      Prices & Flavors
-    </a>
-  </div>
-
-  {/* flavor grid pinned to bottom, sitting on the gradient */}
-  <div className='absolute bottom-4 inset-x-0 z-10 flex justify-center px-4'>
-    <div className='w-full max-w-xs md:max-w-xl'>
-      {gelatoSelection()}
-    </div>
-  </div>
-</section>
+          {/* flavor grid pinned to bottom, sitting on the gradient */}
+          <div className='absolute bottom-4 inset-x-0 z-10 flex justify-center px-4'>
+            <div className='w-full max-w-xs md:max-w-xl'>
+              {gelatoSelection()}
+            </div>
+          </div>
+  </section>
         {/* <HorizontalRule /> */}
       {/* Intro Section */}
         <section aria-labelledby="intro-heading">
