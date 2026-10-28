@@ -74,9 +74,9 @@ body::before {
   background-color: rgba(0, 0, 0, .7);
 }
 
-.title {
+/* .title {
   filter: drop-shadow(0px 10px 5px rgba(0, 0, 0, 1));
-}
+} */
 
 @keyframes slowPan {
   0%, 100% {

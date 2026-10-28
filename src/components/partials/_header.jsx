@@ -46,10 +46,6 @@ const Header = ({ tag, img, menu=false, img_alt = "Header image", tag_alt = "Nom
           ${imageError ? "" : "hidden"}
         
         `}>
-          {/* <div className="text-center opacity-80 text-espresso/90">
-            <p className="mt-2 text-2xl font-semibold">Nomad Cafe</p>
-            <p className="text-sm  mt-1">Ridgewood, NY</p>
-          </div> */}
         </div>
         {/* Logo */}
         <div className="absolute inset-0 flex justify-center items-end z-10 pb-8">
@@ -57,7 +53,7 @@ const Header = ({ tag, img, menu=false, img_alt = "Header image", tag_alt = "Nom
             <img 
               src={tag} 
               alt={tag_alt} 
-              className={`title fade-in z-10 w-auto transition-all duration-500 max-w-[100%] md:max-w-[70%]
+              className={`my-6 fade-in z-10 w-auto transition-all duration-500 max-w-[70%] md:max-w-[40%] 
                 ${ isLogoLoaded ? 'opacity-100' : 'opacity-0' } 
                 
               `}
@@ -72,15 +68,16 @@ const Header = ({ tag, img, menu=false, img_alt = "Header image", tag_alt = "Nom
             />
           {menu && (
             <a href="/menu" className={`
-              ${theme.color.background.secondary} 
+              bg-white
               ${theme.color.text.default} 
-              ${theme.text.body}
-              max-w-[40%] w-full font-black
+              ${theme.text.menuHeading}
+              max-w-[25%] w-full font-black
+              border-solid border-black border-l-8 border-b-8 border-r-2 border-t-2
               flex justify-center items-center text-center
               py-2
-              hover:bg-gamboge
+              hover:bg-gamboge hover:-translate-y-1 hover:translate-x-1
               cursor-pointer 
-              transition-color duration-300 rounded-md shadow-md
+              transition-color duration-300  shadow-md
               `}>
               Menu
             </a>

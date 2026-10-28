@@ -55,9 +55,9 @@ const Home = () => {
       </a>
 
       <Header
-        tag={"/icons-logos/Nomad-logo-name-transparent-White.png"}
+        tag={"/icons-logos/Nomad-Logo-Revamp.webp"}
         img={"/gallery/Tathi_espresso.webp"}
-        img_mobile={"/gallery/Inside_gelato.webp"}
+        // img_mobile={"/gallery/Inside_gelato.webp"}
         img_alt='Barista preparing espresso at Nomad Cafe'
         togglePan={true}
         menu={true}

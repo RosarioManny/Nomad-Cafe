@@ -8,7 +8,7 @@ const Navbar = () => {
 
    // Close mobile menu when route changes
   useEffect(() => {
-    setIsToggled(false)
+    setIsToggled(true)
   }, [location])
 
   // Handle escape key and scroll locking
@@ -55,7 +55,7 @@ const Navbar = () => {
       {/* Skip to main content link */}
       <a 
         href="#main-content" 
-        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-oatmilk p-2 z-50 rounded font-semibold text-espresso"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-oatmilk p-2 z-50  font-semibold text-espresso"
       >
         Skip to main content
       </a>
@@ -68,7 +68,7 @@ const Navbar = () => {
         aria-label="Main navigation"
       >
         <Link 
-          className="w-20 flex m-2 focus:outline-1 rounded" 
+          className="w-20 flex m-2 focus:outline-1 " 
           to="/"
           aria-label="Nomad Cafe homepage"
         >
@@ -89,7 +89,7 @@ const Navbar = () => {
             <Link 
               key={link} 
               to={`/${link}`} 
-              className={`${theme.color.text.light} relative group text-2xl  hover:animate-pulse p-2 focus:outline-1 rounded transition-all duration-200`}
+              className={`${theme.color.text.light} relative group text-2xl  hover:animate-pulse p-2 focus:outline-1 transition-all duration-200`}
               aria-current={location.pathname === `/${link}` ? 'page' : undefined}
             >
               {link.charAt(0).toUpperCase() + link.slice(1)} 
@@ -105,7 +105,7 @@ const Navbar = () => {
         <button 
           onClick={handleClick}
           onKeyDown={handleKeyDown}
-          className="md:hidden relative w-[50px] h-[40px] flex flex-col justify-center items-center space-y-1 p-2 z-30 focus:outline-1 rounded transition-all duration-200"
+          className="md:hidden relative w-[50px] h-[40px] flex flex-col justify-center items-center space-y-1 p-2 z-30 focus:outline-1 transition-all duration-200"
           aria-expanded={isToggled}
           aria-controls="mobile-menu"
           aria-label={isToggled ? "Close navigation menu" : "Open navigation menu"}
@@ -165,11 +165,11 @@ const Navbar = () => {
 }
 
 const BurgerLine = ({ isToggled, index }) => {
-  const lineClass = `rounded bg-oatmilk block h-1 w-10 transition-transform duration-300 ease-in-out`;
+  const lineClass = `bg-oatmilk border border-black border-l-4 border-b-4 p-[2px] block h-full w-12 transition-transform duration-300 ease-in-out`;
   const transforms = [
-    isToggled ? "rotate-45 translate-y-2" : "",
+    isToggled ? "rotate-45 translate-y-2 " : "",
     isToggled ? "opacity-0" : "opacity-100",
-    isToggled ? "-rotate-45 -translate-y-2" : "",
+    isToggled ? "-rotate-45 -translate-y-4" : "",
   ];
   
   return (
