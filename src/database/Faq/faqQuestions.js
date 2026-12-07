@@ -19,15 +19,21 @@ const faqQuestions = [
     ans: "Yes, we have a single bathroom for our guests."},
   {
     que: "Do you do more than just coffee?", 
-    ans: "Yes, we have a wide food selection and our very own homemade gelato!"},
+    ans: "Yes, we have a wide food selection, make our own gelato, and sell merchandise like cups and coffee beans!"
+  },
   {
     que: "Can I make a catering order?", 
     ans: "Yes, we are always available for catering orders. Please call us at (347)-227-8136 or send us an email at nomadcafeandeatery@gmail.com. "
   },
   {
   que: "Do you have a rewards program?", 
-  ans: "Certainly! We have a physical punch card. Buy 10 drinks, get 1 free! Sounds sweet to us."
-},
+  ans: "Certainly! We have a physical stamp card. Buy 9 drinks, get the 10th free! Sounds sweet to us."},
+  {
+  que: "Do you accept card?", 
+  ans: "Yes, we accept all major credit and debit cards, as well as mobile payments like Apple Pay and Google Wallet. Due note, there is a surchage of 3% added to all card transactions. Use cash if you can!"},
+  {
+  que: "Do you have a rewards program?", 
+  ans: "Certainly! We have a physical punch card. Buy 10 drinks, get 1 free! Sounds sweet to us."},
   {
     que: "What beans do you use?", 
     ans: " We proudly serve beans our very own custom blend. Our beans are sourced from sustainable farms in Venezuela and roasted to perfection to bring out their unique flavors. We can't wait for you to try it!"
