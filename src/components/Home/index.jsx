@@ -77,7 +77,7 @@ const Home = () => {
         {/* Incoming NEW Section - Gelato  */}
         <section className={`
           relative overflow-hidden
-          ${theme.design.black_border}
+          ${theme.design.brown_border}
           mx-2 sm:mx-auto my-8 aspect-[3/4] md:aspect-[4/3] max-w-md md:max-w-2xl
           `}>
                   
