@@ -1,20 +1,23 @@
 import { theme } from "../../../styles/themes";
 import ScrollToAnchor from "../../../utils/scrollToAnchor";
 import { ItemRow, PricePill, Pill, AdvisoryNote } from "../components/menu_components";
-import { getBagels, getSandwiches, getSides, getTravelerSandwich, getSignatureDishes } from "../../../utils/Menu/Menu_Items/getMenuItemCategory";
+import { getBagels, getSandwiches, getSides, getTravelerSandwich, getSignatureDishes, getSandwichAddOns} from "../../../utils/Menu/Menu_Items/getMenuItemCategory";
 
 export const MenuBreakfast = () => {
   const bagels = getBagels()
   const sandwiches = getSandwiches()
-  const sandwichAddOns = [
-    { name: "Bacon", price: 3 },
-    { name: "Avocado", price: 2.5 },
-  ]
+  const sandwichAddOns = getSandwichAddOns()
   const sides = getSides()
   const signatureDishes = getSignatureDishes()
   const travelerSandwich = getTravelerSandwich()
   const travelerOptions = travelerSandwich.options[0]
+  const formatAddOnPrice = (price) => {
+  if (price === 0) return "Free";
+  if (price < 1) return `+${Math.round(price * 100)}¢`;
+  return `+$${Number.isInteger(price) ? price : price.toFixed(2)}`;
+};
 
+  console.log("ADDONS", sandwichAddOns.items[0].name)
 
   return (
     <>
@@ -194,21 +197,31 @@ export const MenuBreakfast = () => {
             ))}
           </div>
 
-          <p className={`${theme.color.text.secondary} text-sm font-semibold mb-2`}>
+          <p className={`${theme.color.text.secondary} ${theme.text.body} font-semibold mb-3`}>
             Add-Ons
           </p>
-          <ul
-            className="flex flex-wrap gap-2"
-            aria-label="Sandwich add-ons"
-          >
-            {sandwichAddOns.map((item, i) => (
-              <Pill key={i}>{item.name} +${item.price}</Pill>
+
+          <div className="space-y-3" role="list" aria-label="Sandwich add-ons">
+            {sandwichAddOns.items.map((tier) => (
+              <div key={tier.price} className="flex items-start gap-4" role="listitem">
+                <div className="w-16 shrink-0 pt-1">
+                  <PricePill price={formatAddOnPrice(tier.price)} />
+                </div>
+                <ul
+                  className="flex flex-wrap gap-1"
+                  aria-label={`Add-ons ${formatAddOnPrice(tier.price)}`}
+                >
+                  {tier.base.map((item) => (
+                    <Pill key={item}>{item}</Pill>
+                  ))}
+                </ul>
+              </div>
             ))}
-          </ul>
+          </div>
         </section>
 
         <AdvisoryNote ariaLabel="Sandwich salad information">
-          All sandwiches come with a side salad. <br/> Mixed greens, red onions, sprouts, olive oil, and balsamic glaze.
+          Side Salad contains: <br/> Mixed greens, red onions, sprouts, strawberry, olive oil, and balsamic glaze.
         </AdvisoryNote>
 
         <hr className={`${theme.layout.hr} ${theme.color.background.accent} w-full my-6`} aria-hidden="true" />

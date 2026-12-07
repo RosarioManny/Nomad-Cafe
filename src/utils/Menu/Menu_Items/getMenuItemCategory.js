@@ -9,4 +9,6 @@ export const getBagels = () => getMenuByCategory("Bagels");
 export const getTravelerSandwich = () => getMenuByCategory("The Traveler Sandwich");
 export const getSignatureDishes = () => getMenuByCategory("Signature Dishes");
 export const getSandwiches = () => getMenuByCategory("Sandwiches");
+export const getSandwichAddOns = () => getMenuByCategory("Sandwich Add-Ons");
+
 export const getSides = () => getMenuByCategory("Sides");

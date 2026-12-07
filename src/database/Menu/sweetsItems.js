@@ -105,18 +105,21 @@ const sweetsItems = [
       {
         "name": "Cup of gelato",
         "price": {
-          "1 Scoop": 4.25,
-          "2 Scoops": 6.25,
-          "3 Scoops": 8.00,
-          "4 Scoops": 9.25
+          "Small": 5,
+          "Medium": 6.50,
+          "Large": 8.50,
         }
+      },
+      {
+        "name": "Croissant con gelato",
+        "price": 9.50,
       },
       {
         "name": "Affogato",
         "description": "Espresso with a scoop of your choice",
         "price": {
-          "Single": 6,
-          "Double": 7
+          "Single": 6.75,
+          "Double": 8
         }
       },
     ]

@@ -2,10 +2,10 @@ const menuItems = [
   {
     category: "Bagels",
     description: "Served with your choice of spread - (v)",
-    price: 2.75,
+    price: 3,
     variants: ["Plain", "Whole Wheat", "Sesame", "Everything", "Cinnamon Raisin"],
     addOns: [
-      { name: "Tofu scallion cream cheese (v)", price: 3 },
+      { name: "Vegan Cream Cheese", price: 3 },
       { name: "Scallion cream cheese | Tofu cream cheese (v)", price: 2.5 },
       { name: "Plain cream cheese", price: 2 },
       { name: "Butter, Peanut butter or Jam", price: 1.25 }
@@ -14,7 +14,7 @@ const menuItems = [
   {
     category: "The Traveler Sandwich",
     description: "Two eggs and your choice of cheese (Sub eggs for avocado +$1)",
-    price: 6,
+    price: 6.50,
     options:[ 
       {
         Bread: {
@@ -25,15 +25,18 @@ const menuItems = [
         },
         Proteins: {
           base: [ "Bacon", "Ham", "Turkey" ],
-          price: 3
+          price: 3.50
         },
         Veggies: {
-          base: ["Alfalfa Sprouts", "Roasted Red Peppers", "Spinach", "Onion", "Tomato", "Avocado +$3"],
+          base: ["Alfalfa Sprouts", "Roasted Red Peppers", "Spinach", "Onion", "Tomato", "Pickled Red Onions", "Avocado +$3"],
           price: .75,
         },
         Condiments: {
-          base: ["Mayo", "Ketchup", "Red Cholula", "Green Cholula", "Sriracha", "Vegan Mayo", "Chipotle Aioli", "Salt & Pepper"],
-          price: .50
+          base: [
+            "Mayo", "Ketchup", "Red Cholula", "Green Cholula", "Sriracha", "Salt & Pepper", 
+            "Chipotle Aioli + 50¢","Vegan Mayo +50¢", "Spicy Vegan Mayo +50¢", "Nomad Chimichurri +75¢", "Pesto +75¢",
+            "Mike's Hot Honey +$1"
+          ],
         }
       }
     ]    
@@ -43,7 +46,7 @@ const menuItems = [
     items: [
       {
         name: "Eggscape from NY",
-        price: 14,
+        price: 16.50,
         description: "Two eggs, rosemary parmesan hashbrowns, ham, assorted fruits, and wheat toast platter",
         modifiers: [
           { name: "Sub bacon", price: 1 },
@@ -56,33 +59,28 @@ const menuItems = [
       },
       {
         name: "Cheddar Smashbrowns",
-        price: 13.5,
+        price: 16,
         description: "Two over-easy eggs smashed between cheddar, bacon jam hashbrowns on sriracha topped with scallions"
       },
       {
         name: "Sol Tacos",
-        price: 8,
+        price: 10.50,
         description: "Two tortillas, eggs, pico de gallo, avocado, cheddar",
         modifiers: [
-          { name: "Bacon", price: 3 },
+          { name: "Bacon", price: 3.50 },
           { name: "Ham", price: 3 },
           { name: "Turkey", price: 3 }
         ]
       },
       {
         name: "Loaded Avocado Toast (v)",
-        price: 11,
+        price: 12.50,
         description: "Smashed avocado on thick cut multigrain toast topped with pico de gallo and sprouts ",
         modifiers: [
           { name: "Egg", price: 3 },
           { name: "Sub gluten-free bread", price: 3 }
         ]
       },
-      {
-        name: "Monte Cristo Sliders",
-        price: 12,
-        description: "Two French toast croissants sliders with ham, brie and raspberry jam. Sprinkled with powdered sugar"
-      }
     ]
   },
   {
@@ -90,36 +88,52 @@ const menuItems = [
     items: [
       {
         name: "The Launchpad",
-        price: 12,
-        description: "Turkey, chipotle aioli, cheddar, red onions, spinach, tomato on ciabatta"
+        price: 14.50,
+        description: "Oven roasted turkey with chipotle aioli, cheddar, red onions, spinach, tomato on a toasted ciabatta served with a salad"
       },
       {
         name: "The Runway",
-        price: 12,
-        description: "Turkey, pesto, olive oil, mozzarella, spinach, red onions, roasted peppers on ciabatta"
+        price: 15,
+        description: "Oven roasted turkey with pesto, olive oil, mozzarella, spinach, red onions, roasted red peppers on toasted ciabatta served with a salad"
       },
       {
         name: "Layover",
-        price: 13,
-        description: "6-cheese grilled cheese (Asiago, Fontina, Cheddar, Swiss, Mozzarella) on a parmesean, rosemary crusted bread"
+        price: 15.50,
+        description: "Our famouse 6-cheese grilled cheese with Asiago, Fontina, Cheddar, Swiss, Mozzarella on a rosemary parmesean crusted whole wheat bread served with a salad"
       },
       {
         name: "First Class",
-        price: 13.5,
-        description: "Roast beef, tomatoes, sprouts, mozzarella, truffle glaze, olive oil on baguette"
+        price: 16.5,
+        description: "A quater pound of medium rare roast beef, tomatoes, alfalfa sprouts, mozzarella. with a drizzle of truffle glaze, olive oil on a toasted baguette served with a salad"
       },
       {
         name: "Take It Caprese",
-        price: 12.5,
-        description: "Tomatoes, basil, mozzarella, balsamic glaze, olive oil on baguette",
+        price: 14.5,
+        description: "Vine ripened tomatoes, basil, spinach, mozzarella, balsamic glaze, olive oil on toasted baguette served with a salad",
+      },
+      {
+        name: "Chimi Chimi Yaw",
+        price: 16.5,
+        description: "114 grams of medium rare roast beef, house made chimichurri, pickled red onions and provolone cheese on a toasted ciabatta served with a salad",
       }
+    ]
+  },
+  {
+    category: "Sandwich Add-Ons",
+    items: [
+      { price: 0,    base: ["Mayo", "Ketchup", "Red Cholula", "Green Cholula", "Sriracha", "Salt & Pepper"] },
+      { price: 0.5,  base: ["Chipotle Aioli", "Vegan Mayo", "Spicy Vegan Mayo"] },
+      { price: 0.75, base: ["Spinach", "Tomato", "Red Onions", "Alfalfa Sprouts", "Pickled Red Onions", "Roasted Red Peppers", "Nomad Chimichurri", "Pesto"] },
+      { price: 1,    base: ["Mike's Hot Honey"] },
+      { price: 3,    base: ["Avocado"] },
+      { price: 3.5,  base: ["Bacon", "Turkey", "Ham"] },
     ]
   },
   {
     category: "Sides",
     items: [
       { name: "Greek yogurt, berries & honey", 
-        price: 6 },
+        price: 7 },
       { 
         name: "Rosemary parmesan hashbrown", 
         variants: ["Vegan (v)"],
@@ -131,7 +145,7 @@ const menuItems = [
         price: 7 
       },
       { name: "Seasoned avocado half", 
-        price: 3 
+        price: 3.50
       },
       { name: "Side of bacon", 
         price: 5 
