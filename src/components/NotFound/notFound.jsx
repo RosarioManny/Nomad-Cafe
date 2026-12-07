@@ -10,7 +10,7 @@ const NotFound = () => {
     <main className={`${theme.color.text.default}`} aria-labelledby="not-found-heading">
       <Header
         img={"/gallery/Empty_Cafe_Error.webp"}
-        tag={"/icons-logos/Nomad-logo-name-transparent-White.png"}
+        tag={"/icons-logos/Nomad-Logo-Revamp.webp"}
         img_alt="Inside view of Nomad Cafe"
         
       />
@@ -23,7 +23,7 @@ const NotFound = () => {
           </h1>
 
           <p className={`text-lg ${theme.color.text.default}  mb-2 max-w-md`}>
-            This page wandered off — probably in search of a better cup of coffee.
+            This page wandered off — don't worry, travelers always find their way back. Let's get you back to coffee.
           </p>
 
           <p className={`text-sm ${theme.color.text.primary} opacity-80 mb-10 max-w-sm`}>
@@ -34,7 +34,8 @@ const NotFound = () => {
             <Link
               to="/"
               className={`
-                md:px-4 p-3 w-full rounded-lg 
+                md:px-4 p-3 w-full 
+                ${theme.design.thin_black_border}
                 transition-all duration-300 ease-in-out 
                 
                 hover:bg-gamboge 
@@ -50,7 +51,9 @@ const NotFound = () => {
             <Link
               to="/game"
               className={`
-                md:px-4 p-3 w-full rounded-lg transition-all duration-300 ease-in-out 
+                md:px-4 p-3 w-full 
+                ${theme.design.thin_black_border}
+                transition-all duration-300 ease-in-out 
                 hover:bg-firebrick hover:text-oatmilk
                 whitespace-nowrap
                 ${theme.color.background.accent}

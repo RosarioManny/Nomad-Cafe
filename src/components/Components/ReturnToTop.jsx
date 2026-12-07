@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { theme } from '../../styles/themes';
 
 export const ReturnToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -29,13 +30,14 @@ export const ReturnToTop = () => {
     <button
       onClick={scrollToTop}
       className={`
+        ${theme.color.text.light}
         fixed bottom-6 right-6 z-50 p-2 
-        bg-espresso text-oatmilk 
-        rounded-lg shadow-lg 
+        bg-espresso 
+        shadow-lg 
         transition-all duration-300 transform ease-in-out
-        hover:bg-firebrick hover:scale-105 hover:ring-gamboge hover:ring-2
-        active:bg-firebrick active:ring-gamboge active:ring-opacity-80
-        focus:bg-firebrick focus:ring-gamboge focus:ring-opacity-80
+        hover:bg-gamboge hover:scale-105 hover:ring-espresso hover:ring-2
+        active:bg-gamboge active:ring-espresso active:ring-opacity-80
+        focus:bg-gamboge focus:ring-espresso focus:ring-opacity-80
         ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4 pointer-events-none'}
         
       `}

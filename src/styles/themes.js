@@ -23,10 +23,12 @@ export const theme  = {
     red_border: "border-solid border-firebrick border-l-8 border-b-8 border-r-2 border-t-2",
     brown_border: "border-solid border-espresso border-l-8 border-b-8 border-r-2 border-t-2",
     gamboge_border: "border-solid border-gamboge border-l-8 border-b-8 border-r-2 border-t-2",
+    oatmilk_border: "border-solid border-oatmilk border-l-8 border-b-8 border-r-2 border-t-2",
     thin_black_border: "border-solid border-black border-l-4 border-b-4 border-r-2 border-t-2",
     thin_red_border: "border-solid border-firebrick border-l-4 border-b-4 border-r-2 border-t-2",
     thin_brown_border: "border-solid border-espresso border-l-4 border-b-4 border-r-2 border-t-2",
     thin_gamboge_border: "border-solid border-gamboge border-l-4 border-b-4 border-r-2 border-t-2",
+    thin_oatmilk_border: "border-solid border-oatmilk border-l-4 border-b-4 border-r-2 border-t-2",
   },
   layout: {
     default: "flex justify-center m-4 place-items-center",
